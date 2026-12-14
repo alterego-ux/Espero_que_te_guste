@@ -1,0 +1,9 @@
+PARA POLITA - cómo usarlo
+
+ABRIR EN EL COMPUTADOR: descomprime todo el ZIP y haz doble clic en index.html (Chrome o Edge).
+
+VER EN EL CELULAR (misma red wifi): en la carpeta ejecuta
+    python -m http.server 8000
+y abre en el celular http://IP-DEL-COMPUTADOR:8000
+Úsalo solo en una red de confianza: quien esté en ella puede entrar mientras siga encendido.
+

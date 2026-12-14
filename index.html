@@ -1,0 +1,96 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nuestro álbum, Polita ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{height:100dvh;overflow:hidden;background:radial-gradient(circle at 20% 15%,#6d2a8f,transparent 55%),radial-gradient(circle at 85% 90%,#8a1238,transparent 55%),#22061c;color:#fbe9f1;font:25px/1.35 Caveat,cursive;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:10px}
+h1,h2{font-family:'Great Vibes',cursive;font-weight:400;color:#f6d58e;text-shadow:0 0 22px #f6d58e66;line-height:1.15}
+button{font:inherit;background:linear-gradient(120deg,#8a1238,#6d2a8f);color:#fff;border:2px solid #f6d58e;border-radius:40px;padding:4px 22px;cursor:pointer}
+#tapa{width:min(460px,92vw);height:min(640px,88dvh);border-radius:8px 22px 22px 8px;background:linear-gradient(90deg,#2b0210 0 26px,#f6d58e 27px 29px,#76102f 30px,#45104f);box-shadow:inset 0 0 0 10px #0000,0 30px 70px #000b;outline:2px solid #f6d58e;outline-offset:-18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:20px;padding:45px;transform-origin:left;transition:1s}
+#tapa h1{font-size:clamp(54px,13vw,82px)}#tapa.abre{transform:perspective(1600px) rotateY(-105deg);opacity:0}
+#libro,#nav{display:none}
+#libro{width:min(1100px,100%);flex:1;min-height:0;perspective:2000px}
+.pg{display:none;height:100%;border-radius:18px;overflow:auto;background:linear-gradient(90deg,#4b0d2b,#5c1745 49%,#2a0718 50%,#4a1459 51%,#35104a);border:2px solid #f6d58e;box-shadow:0 25px 60px #000a;transform-origin:left}
+.pg.on{display:flex;animation:pasa .8s ease}@keyframes pasa{from{transform:rotateY(-75deg);opacity:0}}
+.txt,.fotos{width:50%;padding:28px;margin:auto 0;text-align:center}.txt h2{font-size:clamp(42px,6vw,66px);margin-bottom:14px}
+.fotos{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:center;height:100%}
+figure{position:relative;background:#fff8f2;color:#4b0d2b;padding:9px 9px 3px;box-shadow:0 12px 28px #0009;transform:rotate(-3deg);text-align:center;font-size:21px}figure:nth-child(even){transform:rotate(3deg)}
+figure:before{content:'';position:absolute;top:-11px;left:50%;width:76px;height:22px;margin-left:-38px;background:#f6d58ecc;transform:rotate(-4deg)}
+img,video{display:block;max-width:100%;width:auto;height:auto;max-height:62vh;background:#000}img{cursor:zoom-in}figcaption{max-width:220px;margin:auto}
+.n2 figure{max-width:47%}.n3 figure{max-width:45%}.n3 img{max-height:30vh}
+#ic{display:block;width:150px;margin:10px auto 0;animation:vuela 6s ease-in-out infinite}@keyframes vuela{50%{transform:translateY(-18px) rotate(-5deg)}}
+#nav{gap:16px;align-items:center}
+dialog{margin:auto;max-width:94vw;max-height:92dvh;background:#fff8f2;color:#4b0d2b;border:3px solid #f6d58e;border-radius:12px;padding:16px;text-align:center}dialog::backdrop{background:#12020eee}dialog img{max-height:76dvh;margin:0 auto 10px}
+#cd div{white-space:pre-wrap;text-align:left;max-width:640px;margin-bottom:12px}
+.c{position:fixed;bottom:-40px;pointer-events:none;color:#ff8fb3;animation:sube linear infinite;opacity:.55}@keyframes sube{to{transform:translateY(-112dvh) rotate(40deg)}}
+@media(max-width:700px){.pg.on{display:block}.txt,.fotos{width:100%;height:auto;padding:22px 14px}img,video{max-height:48dvh}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+figure img,figure video{margin:0 auto}#nav button,#num{white-space:nowrap}@media(max-width:700px){#nav{gap:8px;font-size:20px}#nav button{padding:4px 14px}.pg{background:linear-gradient(#4b0d2b,#35104a)}}
+.txt p{font-size:23px;max-width:460px;margin:auto}
+</style></head><body>
+<div id="tapa"><h1>Polita &amp; Danycc</h1><p>Nuestro álbum de momentos.<br>Para cuando quieras volver.</p><button id="abrir">Abrir nuestro álbum ❤️</button></div>
+<main id="libro"><article class="pg"><div class="txt"><h2>Nuestros mejores momentos</h2><p>Polita, hice este álbum porque hay momentos que no quiero que se queden guardados en un celular. Quiero que volvamos a vivirlos cada vez que pases una página. Eres mi mejor amiga, la persona que estuvo conmigo en cada momento, y te amo muchísimo.</p></div><div class="fotos n1"><figure class="f"><img loading="lazy" src="media/foto-00.jpeg" alt="Un guiño y una selfie"><figcaption>Un guiño y una selfie</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>Cada salida contigo</h2><p>Daba igual a dónde fuéramos o qué hiciéramos. Si era contigo, ya era un buen día. Un plan cualquiera se convertía en algo que hoy recuerdo con una sonrisa, porque lo bonito nunca fue el lugar: lo bonito eras tú, a mi lado.</p></div><div class="fotos n2"><figure class="f"><img loading="lazy" src="media/foto-02-girada.jpg" alt="Un recuerdo nuestro"><figcaption>Un recuerdo nuestro</figcaption></figure><figure class="f"><img loading="lazy" src="media/foto-14-girada.jpg" alt="Un recuerdo nuestro"><figcaption>Un recuerdo nuestro</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>Cada aventura</h2><p>Caminar sin afán, hablar de todo, tomarnos fotos y perder la noción del tiempo. Así de sencillo y así de inolvidable. Si pudiera devolver el reloj, repetiría cada una de esas aventuras contigo sin pensarlo dos veces.</p></div><div class="fotos n3"><figure class="f"><img loading="lazy" src="media/foto-03.jpeg" alt="Sol, parque y nosotros"><figcaption>Sol, parque y nosotros</figcaption></figure><figure class="f"><img loading="lazy" src="media/foto-04.jpeg" alt="Polita en el columpio"><figcaption>Polita en el columpio</figcaption></figure><figure class="f"><img loading="lazy" src="media/foto-05.jpeg" alt="Un momento de calma"><figcaption>Un momento de calma</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>Nuestras risas</h2><p>Los trabajos que hicimos juntos, las llamadas, las videollamadas, las conversaciones y esas risas que nadie más entendería. Me acompañaste en los días buenos y también en los complicados, y con solo estar ahí todo pesaba menos.</p></div><div class="fotos n2"><figure class="f"><img loading="lazy" src="media/foto-01.jpeg" alt="Cuatro caras, cero seriedad"><figcaption>Cuatro caras, cero seriedad</figcaption></figure><figure class="v"><video controls playsinline preload="none" poster="mini/video-16.jpg" src="media/video-16.mp4"></video><figcaption>Puras risas</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>Como Ícaro</h2><p>Contigo me sentí como Ícaro, como si pudiera volar y olvidarme de todo por un momento. Me hiciste sentir libre, ser yo mismo sin miedo. Ese es un regalo que pocas personas saben dar, y tú me lo diste sin siquiera proponértelo.<svg id="ic" viewBox="0 0 200 140" role="img" aria-label="Una persona volando con alas"><path fill="#f2cd7c" d="M95 62C70 20 35 8 4 18c18 6 22 12 24 18-8-1-14 0-18 3 16 4 22 9 26 15-7 0-12 2-15 5 24 8 52 12 74 3zM105 62c25-42 60-54 91-44-18 6-22 12-24 18 8-1 14 0 18 3-16 4-22 9-26 15 7 0 12 2 15 5-24 8-52 12-74 3z"/><g stroke="#2a0718" stroke-width="9" stroke-linecap="round" fill="none"><path d="M100 60v35l-12 34M100 95l13 33M100 66L76 46M100 66l24-20"/></g><circle cx="100" cy="47" r="11" fill="#2a0718"/></svg></p></div><div class="fotos n1"><figure class="v"><video controls playsinline preload="none" poster="mini/video-12.jpg" src="media/video-12.mp4"></video><figcaption>Saluda a la cámara</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>Qué hermosa eres</h2><p>Quiero que nunca se te olvide: eres hermosa, por fuera y por dentro. Tu sonrisa, tu forma de ser y esa esencia tan tuya iluminan cualquier lugar. El día que lo dudes, vuelve a esta página y recuerda cómo te veo yo.</p></div><div class="fotos n2"><figure class="f"><img loading="lazy" src="media/foto-06.jpeg" alt="Un recuerdo nuestro"><figcaption>Un recuerdo nuestro</figcaption></figure><figure class="f"><img loading="lazy" src="media/foto-07.jpeg" alt="Cielo azul y gorra blanca"><figcaption>Cielo azul y gorra blanca</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>Tú, brillando</h2><p>Eres capaz de muchísimo más de lo que imaginas. Sigue luchando por tus sueños y ten mucha fe, porque con Dios todo va a salir bien. Quiero verte feliz y cumpliendo cada meta, y voy a celebrar cada logro tuyo como si fuera mío.</p></div><div class="fotos n2"><figure class="f"><img loading="lazy" src="media/foto-13.jpeg" alt="Un recuerdo nuestro"><figcaption>Un recuerdo nuestro</figcaption></figure><figure class="f"><img loading="lazy" src="media/foto-15.jpeg" alt="Un recuerdo nuestro"><figcaption>Un recuerdo nuestro</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>Dale play</h2><p>Las fotos guardan tu sonrisa, pero los videos guardan tu voz, tus gestos y tus ocurrencias. Cuando nos hagamos falta, voy a darles play para sentir por un ratico que estamos otra vez juntos, riéndonos como siempre.</p></div><div class="fotos n2"><figure class="v"><video controls playsinline preload="none" poster="mini/video-08.jpg" src="media/video-08.mp4"></video><figcaption>En blanco y negro</figcaption></figure><figure class="v"><video controls playsinline preload="none" poster="mini/video-09.jpg" src="media/video-09.mp4"></video><figcaption>Sonrisas de cerca</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>Nuestra propia serie</h2><p>Si nuestra amistad fuera una serie, sería mi favorita: con risas, con peleas, con reconciliaciones y con capítulos que vería mil veces. Y esto no es el final, apenas es una pausa antes de la próxima temporada.</p></div><div class="fotos n2"><figure class="v"><video controls playsinline preload="none" poster="mini/video-10.jpg" src="media/video-10.mp4"></video><figcaption>Como una serie: la nuestra</figcaption></figure><figure class="v"><video controls playsinline preload="none" poster="mini/video-11.jpg" src="media/video-11.mp4"></video><figcaption>Contigo aprendí…</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>Gracias y perdón</h2><p>Gracias por todo el tiempo que me dedicaste, por tu compañía y por tu paciencia. Perdóname por las veces que te hice enojar y por las peleas; de corazón, te pido disculpas. Nada de eso cambia lo mucho que te amo y lo importante que eres para mí.</p></div><div class="fotos n1"><figure class="v"><video controls playsinline preload="none" poster="mini/video-09.jpg" src="media/video-09.mp4"></video><figcaption>Sonrisas de cerca</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>No es un adiós</h2><p>Sé que las circunstancias están difíciles y que pasará un tiempo sin vernos, y sí, me vas a hacer mucha falta. Pero desde la distancia tienes todo mi apoyo. La distancia no borra lo que vivimos, y yo sé que nos vamos a volver a ver.</p></div><div class="fotos n1"><figure class="f"><img loading="lazy" src="media/foto-00.jpeg" alt="Un guiño y una selfie"><figcaption>Un guiño y una selfie</figcaption></figure></div></article><article class="pg"><div class="txt"><h2>Te amo mucho, Polita</h2><p>Te amo mucho, con todo el cariño que se le puede tener a una mejor amiga. Eres la persona que me hace luchar cada día, y haberte conocido es de lo mejor que me ha pasado en la vida. Pase lo que pase, siempre vas a estar en mi corazón.<br><br>Hasta pronto. Danycc ❤️ :)<br><button id="vc">💌 Leer mi carta completa</button></p></div><div class="fotos n1"><figure class="f"><img loading="lazy" src="media/foto-01.jpeg" alt="Cuatro caras, cero seriedad"><figcaption>Cuatro caras, cero seriedad</figcaption></figure></div></article></main>
+<div id="nav"><button id="a">‹ Atrás</button><span id="num"></span><button id="s">Pasar página ›</button></div>
+<dialog id="fd"><img id="big" alt=""><button onclick="fd.close()">Cerrar</button></dialog>
+<dialog id="cd"><div>Polita:
+
+No sé exactamente por dónde empezar, porque hay tantas cosas que quisiera decirte que probablemente no me alcanzarían las palabras.
+
+Quiero darte las gracias.
+
+Gracias por cada salida, cada aventura, cada llamada, cada videollamada, cada trabajo juntos y cada momento que compartimos.
+
+Gracias por acompañarme en tantos lugares y por convertir situaciones que parecían normales en recuerdos que voy a llevar conmigo durante muchísimo tiempo.
+
+Quiero que sepas algo: no me arrepiento de absolutamente nada. Ni de una sola aventura, ni de una salida, ni de haberte conocido.
+
+Conocerte ha sido lo mejor que me ha pasado en la vida.
+
+Eres una de esas personas que llegan y cambian la manera en que uno ve el mundo. Estuviste presente en muchísimos momentos de mi vida, me hiciste sentir libre y me diste razones para sonreír incluso en días complicados.
+
+Me sentí como Ícaro, viviendo cada aventura como si pudiera volar infinitamente. Y si pudiera volver atrás y repetir cada uno de esos momentos, lo haría una y mil veces.
+
+Sé que probablemente no nos veremos durante mucho tiempo. Las circunstancias están un poco complicadas y quizás ahora nuestros caminos tengan que separarse por un rato.
+
+Pero quiero que entiendas algo: esto no es un adiós.
+
+Yo sé que más adelante volveremos a encontrarnos, tendremos nuevas aventuras y nos reiremos recordando todas estas historias.
+
+También quiero pedirte perdón por las veces que te hice enojar, por las peleas y por aquellos momentos en los que quizás no supe actuar de la mejor manera. De corazón, lo siento. Nunca quise que nuestros momentos se vieran opacados por esas situaciones.
+
+Quiero que sepas que, aunque esté lejos, siempre voy a estar apoyándote.
+
+Y quiero decirte algo más: siempre te voy a querer, Polita. No importa cuánto tiempo pase ni cuánta distancia haya. Eres una persona que marcó mi vida y que siempre tendrá un lugar muy especial en mi corazón.
+
+También quiero que nunca olvides lo hermosa que eres. Siempre vas a estar hermosa, por fuera y por dentro. Ojalá nunca dejes de sonreír ni pierdas esa esencia tan bonita que te hace ser tú.
+
+Sé que ahora las circunstancias no son las mejores, pero quiero que tengas mucha fe. Confío en Dios y sé que todo va a salir bien. Vamos a salir adelante, porque con Dios y esperanza siempre habrá una manera de continuar.
+
+No pierdas la fe en ti misma. Sigue luchando por tus sueños. Quiero verte feliz, quiero verte cumplir cada una de tus metas y quiero que la vida te regale muchísimas cosas bonitas.
+
+Eres una de las personas que me inspiran a seguir luchando cada día.
+
+Gracias por el tiempo que me dedicaste, por tu compañía y por haberme permitido compartir tantos capítulos de mi vida contigo.
+
+No sé cuándo será nuestra próxima aventura, pero espero que cuando llegue podamos mirarnos, sonreír y decir:
+
+"¿Te acuerdas de todo lo que vivimos?"
+
+Porque yo jamás lo voy a olvidar.
+
+Esto no es un adiós, Polita. Es un hasta pronto.
+
+Con muchísimo cariño,
+
+Danycc ❤️</div><button onclick="cd.close()">Cerrar</button></dialog>
+<script>
+const P=[...document.querySelectorAll('.pg')],V=document.querySelectorAll('video');let n=0;
+const ver=k=>{n=Math.max(0,Math.min(P.length-1,k));V.forEach(v=>v.pause());P.forEach((p,j)=>p.classList.toggle('on',j==n));P[n].scrollTop=0;num.textContent=(n+1)+' / '+P.length;a.disabled=!n;s.disabled=n==P.length-1};
+abrir.onclick=()=>{tapa.className='abre';setTimeout(()=>{tapa.style.display='none';libro.style.display='block';nav.style.display='flex';ver(0)},900)};
+a.onclick=()=>ver(n-1);s.onclick=()=>ver(n+1);vc.onclick=()=>cd.showModal();
+onkeydown=e=>{if(libro.style.display=='block'&&!fd.open&&!cd.open&&e.target.tagName!='VIDEO'){if(e.key=='ArrowRight')ver(n+1);if(e.key=='ArrowLeft')ver(n-1)}};
+let x0,y0;libro.ontouchstart=e=>{x0=e.target.tagName=='VIDEO'?null:e.touches[0].clientX;y0=e.touches[0].clientY};
+libro.ontouchend=e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>70&&Math.abs(dx)>2*Math.abs(e.changedTouches[0].clientY-y0))ver(n+(dx<0?1:-1))};
+document.querySelectorAll('figure img').forEach(i=>i.onclick=()=>{big.src=i.src;fd.showModal()});
+V.forEach(v=>{v.onplay=()=>V.forEach(o=>o!=v&&o.pause());v.onerror=()=>v.parentNode.append('No se pudo abrir este video. Está en la carpeta media.')});
+for(let k=0;k<16;k++){const c=document.createElement('span');c.className='c';c.textContent=k%3?'♥':'✦';c.style.cssText=`left:${k*6.3}%;animation-duration:${9+k%7}s;animation-delay:-${k}s`;document.body.append(c)}
+</script></body></html>
